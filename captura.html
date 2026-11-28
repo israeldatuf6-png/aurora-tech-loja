@@ -454,6 +454,9 @@
     .product-card:nth-child(10) { animation-delay: 0.36s; }
     .product-card:nth-child(11) { animation-delay: 0.40s; }
     .product-card:nth-child(12) { animation-delay: 0.44s; }
+    .product-card:nth-child(13) { animation-delay: 0.48s; }
+    .product-card:nth-child(14) { animation-delay: 0.52s; }
+    .product-card:nth-child(15) { animation-delay: 0.56s; }
 
     .product-card:hover {
       transform: translateY(-6px);
@@ -505,6 +508,23 @@
     .badge-new {
       background: linear-gradient(135deg, #e11d2e, #9f1222);
       border-color: transparent;
+    }
+
+    .pc-specs-list {
+      margin: 10px 0 0;
+      padding: 9px 11px;
+      list-style: none;
+      border-radius: 12px;
+      background: rgba(13, 5, 7, 0.82);
+      border: 1px solid var(--border);
+      font-size: 0.77rem;
+      color: #f3d5da;
+      display: grid;
+      gap: 4px;
+    }
+
+    .pc-specs-list li strong {
+      color: #ff9aa3;
     }
 
     .free-ship-tag {
@@ -1447,7 +1467,7 @@
         </div>
         <div>
           <div class="brand-title">AURORA TECH</div>
-          <div class="brand-tag">Smartphones, Notebooks, Consoles, TVs, Drones e Acessórios</div>
+          <div class="brand-tag">Smartphones, PC Gamer, Notebooks, Consoles, TVs e Setup</div>
         </div>
       </div>
 
@@ -1510,7 +1530,7 @@
         <div class="hero-banner-overlay">
           <span class="hero-banner-badge">AURORA TECH • FRETE GRÁTIS</span>
           <h2>Tecnologia de ponta com frete grátis</h2>
-          <p>Confira os lançamentos, kits gamer e garanta o seu no carrinho.</p>
+          <p>Confira os lançamentos, PC gamer completo, cadeira gamer e periféricos.</p>
         </div>
       </section>
 
@@ -1565,6 +1585,7 @@
 
       <div class="filter-bar" id="filterBar">
         <button type="button" class="filter-chip active" data-cat="todos">Todos</button>
+        <button type="button" class="filter-chip" data-cat="pcgamer">PC &amp; Setup Gamer</button>
         <button type="button" class="filter-chip" data-cat="galaxy">Galaxy / Android</button>
         <button type="button" class="filter-chip" data-cat="iphone">iPhones</button>
         <button type="button" class="filter-chip" data-cat="consoles">Consoles</button>
@@ -1575,6 +1596,109 @@
       </div>
 
       <section class="products-grid" id="productsGrid">
+        <article
+          class="product-card"
+          data-cat="pcgamer"
+          data-id="pc-gamer-completo-rtx"
+          data-nome="PC Gamer Completo Ryzen 7 5700X + RTX 4060 8GB + 32GB RAM + SSD 1TB"
+          data-preco="4799.00"
+        >
+          <div class="product-img-wrap">
+            <span class="badge-top badge-new">Setup Completo • RTX 4060</span>
+            <img
+              src="./pc-gamer-completo.jpg"
+              alt="PC Gamer Completo Ryzen 7 RTX 4060 32GB RAM"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <div class="product-body">
+            <div>
+              <h2>PC Gamer Completo Ryzen 7 + RTX 4060</h2>
+              <p>Máquina montada, testada e pronta para rodar jogos competitivos e pesados em Ultra com alto FPS.</p>
+              <ul class="pc-specs-list">
+                <li><strong>Processador:</strong> AMD Ryzen 7 5700X (8 Núcleos / 16 Threads)</li>
+                <li><strong>Placa de Vídeo:</strong> NVIDIA GeForce RTX 4060 8GB GDDR6</li>
+                <li><strong>Memória RAM:</strong> 32GB DDR4 3200MHz Dual Channel (2x16GB)</li>
+                <li><strong>Armazenamento:</strong> SSD NVMe M.2 1TB Ultra Rápido</li>
+                <li><strong>Fonte &amp; Cooling:</strong> Fonte 650W 80 Plus Bronze + Water Cooler 240mm ARGB</li>
+              </ul>
+              <div class="rating">★★★★★ 5,0 (98 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
+            </div>
+            <div>
+              <div class="price-box">
+                <span class="price-old">R$ 6.299,00</span>
+                <span class="price-now">R$ 4.799,00</span>
+              </div>
+              <button type="button" class="add-btn">Escolher e adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="product-card"
+          data-cat="pcgamer"
+          data-id="gabinete-gamer-rgb"
+          data-nome="Gabinete Gamer Mid Tower Vidro Temperado + 4 Fans ARGB"
+          data-preco="349.00"
+        >
+          <div class="product-img-wrap">
+            <span class="badge-top badge-new">Vidro Temperado • 4 Fans</span>
+            <img
+              src="./gabinete-gamer.jpg"
+              alt="Gabinete Gamer Mid Tower Vidro Temperado"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <div class="product-body">
+            <div>
+              <h2>Gabinete Gamer Mid Tower Vidro Temperado</h2>
+              <p>Lateral e frente em vidro temperado, fluxo de ar otimizado, suporte para Water Cooler 360mm e 4 coolers ARGB inclusos.</p>
+              <div class="rating">★★★★★ 4,9 (74 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
+            </div>
+            <div>
+              <div class="price-box">
+                <span class="price-old">R$ 499,00</span>
+                <span class="price-now">R$ 349,00</span>
+              </div>
+              <button type="button" class="add-btn">Escolher e adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="product-card"
+          data-cat="pcgamer"
+          data-id="cadeira-gamer-ergonomica"
+          data-nome="Cadeira Gamer Ergonômica Reclinável 180° com Almofadas"
+          data-preco="749.00"
+        >
+          <div class="product-img-wrap">
+            <span class="badge-top badge-new">Conforto Pro • Reclinável</span>
+            <img
+              src="./cadeira-gamer.jpg"
+              alt="Cadeira Gamer Ergonômica Reclinável"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <div class="product-body">
+            <div>
+              <h2>Cadeira Gamer Ergonômica Reclinável</h2>
+              <p>Estrutura reforçada em aço, encosto reclinável até 180°, apoios de braço ajustáveis, pistão classe 4 e almofadas cervical/lombar.</p>
+              <div class="rating">★★★★★ 4,9 (119 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
+            </div>
+            <div>
+              <div class="price-box">
+                <span class="price-old">R$ 1.099,00</span>
+                <span class="price-now">R$ 749,00</span>
+              </div>
+              <button type="button" class="add-btn">Escolher e adicionar</button>
+            </div>
+          </div>
+        </article>
+
         <article
           class="product-card"
           data-cat="galaxy"
@@ -1989,18 +2113,18 @@
         <div class="reviews-grid">
           <div class="review-card">
             <div>★★★★★</div>
+            <p>"PC Gamer chegou montado certinho com RTX 4060 e 32GB de RAM, rodando tudo no Ultra."</p>
+            <div class="review-author">Rafael S. • PC Gamer Ryzen 7 + RTX 4060</div>
+          </div>
+          <div class="review-card">
+            <div>★★★★★</div>
             <p>"Galaxy S26 Ultra chegou impecável, com frete grátis e tela incrível."</p>
             <div class="review-author">Matheus P. • Galaxy S26 Ultra</div>
           </div>
           <div class="review-card">
             <div>★★★★★</div>
-            <p>"Aparelho impecável, acabamento lindo e entrega dentro do prazo combinado."</p>
-            <div class="review-author">Camila R. • iPhone 18 Pro</div>
-          </div>
-          <div class="review-card">
-            <div>★★★★★</div>
-            <p>"PlayStation 5 chegou bem embalado e rodando tudo liso."</p>
-            <div class="review-author">Lucas M. • PlayStation 5</div>
+            <p>"Cadeira gamer muito confortável e entrega dentro do prazo combinado."</p>
+            <div class="review-author">Camila R. • Cadeira Gamer Ergonômica</div>
           </div>
         </div>
       </section>
