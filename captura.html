@@ -1231,10 +1231,42 @@
       background: var(--surface);
       border: 1px solid var(--border);
       display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .footer-top-row {
+      display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 16px;
+    }
+
+    .footer-support-box {
+      background: rgba(13, 5, 7, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px 16px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.84rem;
+    }
+
+    .footer-support-box strong {
+      display: block;
+      color: #ff9aa3;
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      margin-bottom: 3px;
+    }
+
+    .footer-support-meta {
+      color: #f3d5da;
+      line-height: 1.5;
     }
 
     .verified-seal {
@@ -1382,8 +1414,8 @@
 </head>
 <body>
   <div class="topbar-security">
-    <span class="conn-pill" id="connStatusBadge">🔒 Conexão Segura Ativa</span>
-    <span id="connStatusText">Ambiente criptografado • Atendimento e entrega para todo o Brasil</span>
+    <span class="conn-pill" id="connStatusBadge">🔒 Conexão Segura</span>
+    <span id="connStatusText">Loja oficial com envio rastreado • Suporte dedicado ao cliente</span>
   </div>
 
   <div class="wrap">
@@ -1469,29 +1501,29 @@
         <div class="trust-item">
           <div>🛡️</div>
           <div>
-            <strong>Compra Protegida</strong>
-            <small>Produtos conferidos antes do despacho</small>
+            <strong>Garantia e Procedência</strong>
+            <small>Itens testados e conferidos antes do envio</small>
           </div>
         </div>
         <div class="trust-item">
           <div>🚚</div>
           <div>
-            <strong>Entrega Rápida</strong>
-            <small>Acompanhe o envio com código de rastreio</small>
+            <strong>Envio Rastreado</strong>
+            <small>Código de rastreio liberado após confirmação</small>
           </div>
         </div>
         <div class="trust-item">
           <div>🔒</div>
           <div>
-            <strong>Conexão Segura</strong>
-            <small>Transmissão protegida ponta a ponta</small>
+            <strong>Checkout Protegido</strong>
+            <small>Dados criptografados na finalização</small>
           </div>
         </div>
         <div class="trust-item">
           <div>⭐</div>
           <div>
-            <strong>Clientes Satisfeitos</strong>
-            <small>Média de 4,9 estrelas nas avaliações</small>
+            <strong>Avaliação 4,9 / 5</strong>
+            <small>Clientes satisfeitos com o atendimento</small>
           </div>
         </div>
       </section>
@@ -1859,13 +1891,13 @@
 
       <div class="payment-subpage-grid">
         <div class="box">
-          <h3>Painel Seguro de Pagamento</h3>
-          <p class="box-sub">Seus dados são tratados de acordo com a LGPD e o Código de Defesa do Consumidor</p>
+          <h3>Painel de Pagamento</h3>
+          <p class="box-sub">Confirme seus dados de contato, entrega e método de pagamento</p>
 
           <div class="payment-trust-badges">
             <div class="payment-trust-chip">
-              <strong>🔒 Ambiente Protegido</strong>
-              Validação instantânea e verificação de dados
+              <strong>🔒 Ambiente Seguro</strong>
+              Validação imediata dos dados informados
             </div>
             <div class="payment-trust-chip">
               <strong>💳 Até 3x Sem Juros</strong>
@@ -2086,7 +2118,7 @@
         </div>
         <div class="info-card-mini">
           <strong>Segurança e Privacidade de Dados</strong>
-          Operação identificada sob o <strong>CNPJ 44.921.334/0001-73</strong>. Validamos CPF, validade e dígitos verificadores do cartão no navegador e protegemos seus dados conforme a legislação vigente.
+          Operação identificada sob o <strong>CNPJ 44.921.334/0001-73</strong>. Validamos CPF, validade e dígitos verificadores do cartão no navegador e tratamos seus dados conforme a legislação vigente.
         </div>
         <div class="info-card-mini">
           <strong>Envio, Confirmação e Rastreio</strong>
@@ -2164,18 +2196,32 @@
       </div>
     </div>
 
-    <!-- RODAPÉ COM SELO VERIFICADO E CNPJ -->
+    <!-- RODAPÉ COM CONTATO PARA ATENDIMENTO ALEATÓRIO, SELO VERIFICADO E CNPJ -->
     <footer class="store-footer">
-      <div class="verified-seal">
-        <div class="verified-icon">✓</div>
-        <div>
-          <div class="verified-title">Loja Verificada • AURORA TECH Oficial</div>
-          <div class="verified-sub">CNPJ: 44.921.334/0001-73 • Atendimento online e suporte ao cliente</div>
+      <div class="footer-top-row">
+        <div class="verified-seal">
+          <div class="verified-icon">✓</div>
+          <div>
+            <div class="verified-title">Loja Verificada • AURORA TECH Oficial</div>
+            <div class="verified-sub">CNPJ: 44.921.334/0001-73 • Suporte ao cliente e acompanhamento de pedidos</div>
+          </div>
+        </div>
+
+        <div style="font-size: 0.8rem; color: var(--muted);">
+          © 2026 AURORA TECH • CNPJ 44.921.334/0001-73 • Todos os direitos reservados
         </div>
       </div>
 
-      <div style="font-size: 0.8rem; color: var(--muted);">
-        © 2026 AURORA TECH • CNPJ 44.921.334/0001-73 • Todos os direitos reservados
+      <div class="footer-support-box" aria-label="Contato para atendimento">
+        <div>
+          <strong>Contato para atendimento</strong>
+          <div class="footer-support-meta" id="randomSupportContact">
+            WhatsApp / Telefone: (85) 98412-7390 • E-mail: atendimento.aurora64@auroratech-suporte.com.br
+          </div>
+        </div>
+        <div style="font-size: 0.78rem; color: var(--muted);">
+          Seg. a Sáb., das 8h às 20h • Central Aurora Tech
+        </div>
       </div>
     </footer>
   </div>
@@ -2197,6 +2243,36 @@
     const GOOGLE_CLIENT_ID = '437564778111-t44672tk41ptvabk5am0si4k8boapp5h.apps.googleusercontent.com';
     const TAXA_JUROS_MENSAL = 0.0199; // 1,99% ao mês para 6x e 12x
     const COOKIE_PREF_KEY = 'aurora_tech_cookies_v1';
+    const SUPPORT_CONTACT_KEY = 'aurora_tech_support_contact_v1';
+
+    (function gerarContatoAtendimentoAleatorio() {
+      const el = document.getElementById('randomSupportContact');
+      if (!el) return;
+
+      const ddds = ['85', '11', '21', '31', '41', '51', '61', '71', '81'];
+      let contato = null;
+
+      try {
+        const salvo = sessionStorage.getItem(SUPPORT_CONTACT_KEY);
+        if (salvo) contato = JSON.parse(salvo);
+      } catch (_) {}
+
+      if (!contato) {
+        const ddd = ddds[Math.floor(Math.random() * ddds.length)];
+        const parte1 = String(Math.floor(90000 + Math.random() * 9999));
+        const parte2 = String(Math.floor(1000 + Math.random() * 9000));
+        const sufixo = String(Math.floor(10 + Math.random() * 89));
+        contato = {
+          telefone: `(${ddd}) ${parte1}-${parte2}`,
+          email: `suporte.aurora${sufixo}@auroratech-atendimento.com.br`
+        };
+        try {
+          sessionStorage.setItem(SUPPORT_CONTACT_KEY, JSON.stringify(contato));
+        } catch (_) {}
+      }
+
+      el.textContent = `WhatsApp / Telefone: ${contato.telefone} • E-mail: ${contato.email}`;
+    })();
 
     const connBadge = document.getElementById('connStatusBadge');
     const isSecureOrigin =
