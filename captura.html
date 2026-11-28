@@ -443,14 +443,17 @@
       transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease, box-shadow 0.25s ease;
     }
 
-    .product-card:nth-child(2) { animation-delay: 0.05s; }
-    .product-card:nth-child(3) { animation-delay: 0.10s; }
-    .product-card:nth-child(4) { animation-delay: 0.15s; }
-    .product-card:nth-child(5) { animation-delay: 0.20s; }
-    .product-card:nth-child(6) { animation-delay: 0.25s; }
-    .product-card:nth-child(7) { animation-delay: 0.30s; }
-    .product-card:nth-child(8) { animation-delay: 0.35s; }
-    .product-card:nth-child(9) { animation-delay: 0.40s; }
+    .product-card:nth-child(2) { animation-delay: 0.04s; }
+    .product-card:nth-child(3) { animation-delay: 0.08s; }
+    .product-card:nth-child(4) { animation-delay: 0.12s; }
+    .product-card:nth-child(5) { animation-delay: 0.16s; }
+    .product-card:nth-child(6) { animation-delay: 0.20s; }
+    .product-card:nth-child(7) { animation-delay: 0.24s; }
+    .product-card:nth-child(8) { animation-delay: 0.28s; }
+    .product-card:nth-child(9) { animation-delay: 0.32s; }
+    .product-card:nth-child(10) { animation-delay: 0.36s; }
+    .product-card:nth-child(11) { animation-delay: 0.40s; }
+    .product-card:nth-child(12) { animation-delay: 0.44s; }
 
     .product-card:hover {
       transform: translateY(-6px);
@@ -502,6 +505,20 @@
     .badge-new {
       background: linear-gradient(135deg, #e11d2e, #9f1222);
       border-color: transparent;
+    }
+
+    .free-ship-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      background: rgba(225, 29, 46, 0.16);
+      border: 1px solid rgba(255, 59, 78, 0.38);
+      color: #ff9aa3;
     }
 
     .product-body {
@@ -1415,7 +1432,7 @@
 <body>
   <div class="topbar-security">
     <span class="conn-pill" id="connStatusBadge">🔒 Conexão Segura</span>
-    <span id="connStatusText">Loja oficial com envio rastreado • Suporte dedicado ao cliente</span>
+    <span id="connStatusText">Frete grátis em todo o catálogo • Envio rastreado e suporte dedicado</span>
   </div>
 
   <div class="wrap">
@@ -1491,13 +1508,20 @@
       <section class="hero-banner-gif" aria-label="Destaque Aurora Tech">
         <img src="aurora-oferta-075x.gif" alt="Animação promocional da Aurora Tech" />
         <div class="hero-banner-overlay">
-          <span class="hero-banner-badge">AURORA TECH • OFERTAS</span>
-          <h2>Tecnologia de ponta com envio rápido</h2>
-          <p>Confira os lançamentos e garanta o seu no carrinho.</p>
+          <span class="hero-banner-badge">AURORA TECH • FRETE GRÁTIS</span>
+          <h2>Tecnologia de ponta com frete grátis</h2>
+          <p>Confira os lançamentos, kits gamer e garanta o seu no carrinho.</p>
         </div>
       </section>
 
       <section class="trust-strip">
+        <div class="trust-item">
+          <div>📦</div>
+          <div>
+            <strong>Frete Grátis</strong>
+            <small>Entrega sem custo extra em todos os produtos</small>
+          </div>
+        </div>
         <div class="trust-item">
           <div>🛡️</div>
           <div>
@@ -1513,13 +1537,6 @@
           </div>
         </div>
         <div class="trust-item">
-          <div>🔒</div>
-          <div>
-            <strong>Checkout Protegido</strong>
-            <small>Dados criptografados na finalização</small>
-          </div>
-        </div>
-        <div class="trust-item">
           <div>⭐</div>
           <div>
             <strong>Avaliação 4,9 / 5</strong>
@@ -1531,7 +1548,7 @@
       <div class="section-head">
         <div>
           <h1>Catálogo em Oferta</h1>
-          <p>Escolha seus produtos, adicione ao carrinho e siga para o pagamento.</p>
+          <p>Todos os itens contam com frete grátis. Escolha, adicione ao carrinho e finalize o pagamento.</p>
         </div>
 
         <div class="search-box-wrap">
@@ -1554,7 +1571,7 @@
         <button type="button" class="filter-chip" data-cat="notebook">Notebooks</button>
         <button type="button" class="filter-chip" data-cat="tv">TVs &amp; Displays</button>
         <button type="button" class="filter-chip" data-cat="drone">Drones</button>
-        <button type="button" class="filter-chip" data-cat="acessorios">Áudio &amp; Smartwatches</button>
+        <button type="button" class="filter-chip" data-cat="acessorios">Áudio, Kits &amp; Acessórios</button>
       </div>
 
       <section class="products-grid" id="productsGrid">
@@ -1578,6 +1595,7 @@
               <h2>Samsung Galaxy S26 Ultra 256GB Black</h2>
               <p>Acabamento Black premium, caneta S Pen integrada, conectividade 5G AI e câmeras avançadas.</p>
               <div class="rating">★★★★★ 5,0 (112 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1609,6 +1627,7 @@
               <h2>iPhone 18 Pro 256GB Vinho</h2>
               <p>Acabamento premium em tom vinho, sistema triplo de câmeras e alta performance.</p>
               <div class="rating">★★★★★ 5,0 (64 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1640,6 +1659,7 @@
               <h2>iPhone 13 128GB Branco</h2>
               <p>Tela Super Retina XDR 6.1", câmera dupla e excelente desempenho diário.</p>
               <div class="rating">★★★★★ 4,9 (128 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1671,6 +1691,7 @@
               <h2>PlayStation 5</h2>
               <p>Console de nova geração com SSD ultrarrápido, gráficos em alta definição e controle DualSense.</p>
               <div class="rating">★★★★★ 5,0 (154 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1702,6 +1723,7 @@
               <h2>Notebook Full HD 16GB / 512GB SSD</h2>
               <p>Ideal para trabalho, estudos, planilhas e navegação rápida com SSD veloz.</p>
               <div class="rating">★★★★★ 4,8 (94 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1733,6 +1755,7 @@
               <h2>Smart TV 65" 4K UHD HDR</h2>
               <p>Painel de 65 polegadas com resolução 4K UHD, suporte HDR, som imersivo e apps de streaming integrados.</p>
               <div class="rating">★★★★★ 4,9 (89 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1764,11 +1787,108 @@
               <h2>Drone 4K Câmera Dupla</h2>
               <p>Compacto e dobrável, com controle remoto e gravação aérea em alta definição.</p>
               <div class="rating">★★★★☆ 4,8 (76 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
                 <span class="price-old">R$ 690,00</span>
                 <span class="price-now">R$ 390,00</span>
+              </div>
+              <button type="button" class="add-btn">Escolher e adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="product-card"
+          data-cat="acessorios"
+          data-id="kit-gamer-teclado-mouse"
+          data-nome="Kit Gamer Teclado + Mouse RGB"
+          data-preco="199.00"
+        >
+          <div class="product-img-wrap">
+            <span class="badge-top badge-new">Combo • Teclado + Mouse</span>
+            <img
+              src="./kit-gamer-teclado-mouse.jpg"
+              alt="Kit Gamer Teclado e Mouse RGB"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1541140532154-b024d705b90a?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <div class="product-body">
+            <div>
+              <h2>Kit Gamer Teclado + Mouse RGB</h2>
+              <p>Conjunto completo com teclado gamer retroiluminado e mouse ergonômico de alta resposta para jogos e setup.</p>
+              <div class="rating">★★★★★ 4,9 (83 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
+            </div>
+            <div>
+              <div class="price-box">
+                <span class="price-old">R$ 329,00</span>
+                <span class="price-now">R$ 199,00</span>
+              </div>
+              <button type="button" class="add-btn">Escolher e adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="product-card"
+          data-cat="acessorios"
+          data-id="teclado-gamer-rgb"
+          data-nome="Teclado Mecânico Gamer RGB"
+          data-preco="139.00"
+        >
+          <div class="product-img-wrap">
+            <span class="badge-top">Teclado Gamer</span>
+            <img
+              src="./teclado-gamer-rgb.jpg"
+              alt="Teclado Mecânico Gamer RGB"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <div class="product-body">
+            <div>
+              <h2>Teclado Mecânico Gamer RGB</h2>
+              <p>Teclado individual com iluminação RGB, teclas macias e rápidas e construção resistente para partidas intensas.</p>
+              <div class="rating">★★★★★ 4,9 (67 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
+            </div>
+            <div>
+              <div class="price-box">
+                <span class="price-old">R$ 219,00</span>
+                <span class="price-now">R$ 139,00</span>
+              </div>
+              <button type="button" class="add-btn">Escolher e adicionar</button>
+            </div>
+          </div>
+        </article>
+
+        <article
+          class="product-card"
+          data-cat="acessorios"
+          data-id="mouse-gamer-rgb"
+          data-nome="Mouse Gamer RGB Alta Precisão"
+          data-preco="89.00"
+        >
+          <div class="product-img-wrap">
+            <span class="badge-top">Mouse Gamer</span>
+            <img
+              src="./mouse-gamer-rgb.jpg"
+              alt="Mouse Gamer RGB Alta Precisão"
+              onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=800&q=80';"
+            />
+          </div>
+          <div class="product-body">
+            <div>
+              <h2>Mouse Gamer RGB Alta Precisão</h2>
+              <p>Mouse individual com pegada confortável, sensor preciso, botões laterais e iluminação RGB.</p>
+              <div class="rating">★★★★★ 4,8 (59 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
+            </div>
+            <div>
+              <div class="price-box">
+                <span class="price-old">R$ 149,00</span>
+                <span class="price-now">R$ 89,00</span>
               </div>
               <button type="button" class="add-btn">Escolher e adicionar</button>
             </div>
@@ -1795,6 +1915,7 @@
               <h2>Fone Wireless ANC Pro</h2>
               <p>Áudio nítido, graves encorpados, estojo de carga rápida e conexão estável.</p>
               <div class="rating">★★★★★ 4,9 (52 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1826,6 +1947,7 @@
               <h2>Smartwatch Série Ultra GPS</h2>
               <p>Tela ampla de alta visibilidade, notificações no pulso e bateria de longa duração.</p>
               <div class="rating">★★★★★ 4,8 (41 avaliações)</div>
+              <span class="free-ship-tag">✓ Frete Grátis</span>
             </div>
             <div>
               <div class="price-box">
@@ -1844,10 +1966,15 @@
 
       <div class="box" id="cartSection">
         <h3>Seu Carrinho</h3>
-        <p class="box-sub">Confira seus produtos e avance para a etapa de pagamento</p>
+        <p class="box-sub">Frete grátis incluso em todos os itens • Avance para o pagamento</p>
 
         <div id="cartItemsContainer">
           <div class="cart-empty">Seu carrinho está vazio. Clique em "Escolher e adicionar" em um produto.</div>
+        </div>
+
+        <div class="cart-total-row">
+          <span>Frete</span>
+          <span style="color: #ff9aa3;">Grátis</span>
         </div>
 
         <div class="cart-total-row">
@@ -1862,7 +1989,7 @@
         <div class="reviews-grid">
           <div class="review-card">
             <div>★★★★★</div>
-            <p>"Galaxy S26 Ultra chegou impecável, tela incrível e S Pen super responsiva."</p>
+            <p>"Galaxy S26 Ultra chegou impecável, com frete grátis e tela incrível."</p>
             <div class="review-author">Matheus P. • Galaxy S26 Ultra</div>
           </div>
           <div class="review-card">
@@ -1884,7 +2011,7 @@
       <div class="section-head">
         <div>
           <h1>Finalizar Pagamento</h1>
-          <p>Preencha seus dados de entrega, confira as condições de juros e escolha a forma de pagamento.</p>
+          <p>Frete grátis aplicado automaticamente. Preencha seus dados e escolha como pagar.</p>
         </div>
         <button type="button" class="secondary-btn" id="backToStoreBtn">← Voltar para a loja</button>
       </div>
@@ -1896,8 +2023,8 @@
 
           <div class="payment-trust-badges">
             <div class="payment-trust-chip">
-              <strong>🔒 Ambiente Seguro</strong>
-              Validação imediata dos dados informados
+              <strong>📦 Frete Grátis</strong>
+              Sem cobrança de entrega no seu pedido
             </div>
             <div class="payment-trust-chip">
               <strong>💳 Até 3x Sem Juros</strong>
@@ -2100,8 +2227,12 @@
 
         <div class="box">
           <h3>Resumo do Pedido</h3>
-          <p class="box-sub">Itens do carrinho incluídos e simulação de parcelamento</p>
+          <p class="box-sub">Itens do carrinho, frete grátis e simulação de parcelamento</p>
           <div id="paymentCartSummary"></div>
+          <div class="cart-total-row" style="font-size: 0.96rem; padding-top: 12px;">
+            <span>Frete</span>
+            <span style="color: #ff9aa3;">Grátis (R$ 0,00)</span>
+          </div>
           <div id="paymentInstallmentInfo" style="margin-top: 12px; font-size: 0.82rem; color: var(--muted);"></div>
           <div class="cart-total-row">
             <span>Total a pagar</span>
@@ -2113,12 +2244,12 @@
       <!-- INFORMAÇÕES DETALHADAS ABAIXO DO PAINEL DE PAGAMENTO -->
       <section class="payment-bottom-info" aria-label="Informações adicionais de pagamento e segurança">
         <div class="info-card-mini">
-          <strong>Regras de Parcelamento e Juros</strong>
-          Parcelas de <strong>1x até 3x</strong> possuem <strong>0,00% de juros</strong> (valor total igual ao subtotal do carrinho). Parcelamentos em <strong>6x</strong> ou <strong>12x</strong> aplicam taxa de <strong>1,99% ao mês</strong> com simulação transparente exibida antes de confirmar.
+          <strong>Frete Grátis e Regras de Parcelamento</strong>
+          Todos os pedidos têm <strong>frete grátis</strong>. Parcelas de <strong>1x até 3x</strong> possuem <strong>0,00% de juros</strong>, e parcelamentos em <strong>6x</strong> ou <strong>12x</strong> aplicam <strong>1,99% ao mês</strong> com simulação transparente.
         </div>
         <div class="info-card-mini">
           <strong>Segurança e Privacidade de Dados</strong>
-          Operação identificada sob o <strong>CNPJ 44.921.334/0001-73</strong>. Validamos CPF, validade e dígitos verificadores do cartão no navegador e tratamos seus dados conforme a legislação vigente.
+          Operação identificada sob o <strong>CNPJ 44.921.334/0001-73</strong>. Validamos CPF, validade e dígitos verificadores do cartão no navegador e protegemos seus dados conforme a legislação vigente.
         </div>
         <div class="info-card-mini">
           <strong>Envio, Confirmação e Rastreio</strong>
@@ -2132,7 +2263,7 @@
       <div class="box" style="max-width: 660px; margin: 0 auto;">
         <span class="confirm-badge">✓ PAGAMENTO AUTORIZADO</span>
         <h3>Pagamento Autorizado</h3>
-        <p class="box-sub">Comprovante gerado e pedido encaminhado para preparação e envio.</p>
+        <p class="box-sub">Comprovante gerado e pedido encaminhado para separação com frete grátis.</p>
         <div id="confirmacaoDetalhes" style="font-size: 0.92rem; line-height: 1.65; color: #f3d5da;"></div>
         <button type="button" class="primary-action-btn" id="goToTrackingBtn">Ver rastreamento do pedido (4 etapas) →</button>
         <button type="button" class="secondary-btn" id="newOrderBtn" style="width: 100%; margin-top: 10px;">Voltar à loja</button>
@@ -2145,7 +2276,7 @@
         <div>
           <span class="confirm-badge">✓ PAGAMENTO AUTORIZADO</span>
           <h1>Rastreamento do Pedido</h1>
-          <p>Acompanhe seu pedido em 4 etapas — atualmente em Separação.</p>
+          <p>Acompanhe seu pedido com frete grátis em 4 etapas — atualmente em Separação.</p>
         </div>
         <button type="button" class="secondary-btn" id="trackingBackStoreBtn">← Voltar para a loja</button>
       </div>
@@ -2181,7 +2312,7 @@
             <div class="step-num">3</div>
             <div class="step-status-pill">Aguardando</div>
             <div class="step-title">Em Transporte</div>
-            <p class="step-desc">Pedido despachado e a caminho do endereço de entrega.</p>
+            <p class="step-desc">Pedido despachado com frete grátis a caminho do endereço informado.</p>
           </div>
 
           <div class="step-card" data-step="4">
@@ -2203,7 +2334,7 @@
           <div class="verified-icon">✓</div>
           <div>
             <div class="verified-title">Loja Verificada • AURORA TECH Oficial</div>
-            <div class="verified-sub">CNPJ: 44.921.334/0001-73 • Suporte ao cliente e acompanhamento de pedidos</div>
+            <div class="verified-sub">CNPJ: 44.921.334/0001-73 • Frete grátis, suporte ao cliente e acompanhamento de pedidos</div>
           </div>
         </div>
 
@@ -2337,8 +2468,8 @@
           valorJuros: 0,
           descricaoCurta:
             n === 1
-              ? `1x de ${formatarMoeda(valorParcela)} sem juros`
-              : `${n}x de ${formatarMoeda(valorParcela)} sem juros (0,00% a.m.)`
+              ? `1x de ${formatarMoeda(valorParcela)} sem juros (Frete Grátis)`
+              : `${n}x de ${formatarMoeda(valorParcela)} sem juros (0,00% a.m. • Frete Grátis)`
         };
       }
 
@@ -2355,7 +2486,7 @@
         valorParcela,
         totalComJuros,
         valorJuros,
-        descricaoCurta: `${n}x de ${formatarMoeda(valorParcela)} com juros de 1,99% a.m. (Total: ${formatarMoeda(totalComJuros)})`
+        descricaoCurta: `${n}x de ${formatarMoeda(valorParcela)} com juros de 1,99% a.m. (Total: ${formatarMoeda(totalComJuros)} • Frete Grátis)`
       };
     }
 
@@ -2619,11 +2750,11 @@
 
       if (summaryEl) {
         if (subtotal <= 0) {
-          summaryEl.innerHTML = 'Adicione itens ao carrinho para calcular as parcelas.';
+          summaryEl.innerHTML = 'Adicione itens ao carrinho para calcular as parcelas (Frete Grátis).';
         } else if (!det.temJuros) {
-          summaryEl.innerHTML = `<span class="installment-highlight">Sem juros (0,00% a.m.):</span> ${det.parcelas}x de <strong>${formatarMoeda(det.valorParcela)}</strong> • Total: <strong>${formatarMoeda(det.totalComJuros)}</strong>`;
+          summaryEl.innerHTML = `<span class="installment-highlight">Sem juros (0,00% a.m.):</span> ${det.parcelas}x de <strong>${formatarMoeda(det.valorParcela)}</strong> • Total: <strong>${formatarMoeda(det.totalComJuros)}</strong> • Frete Grátis`;
         } else {
-          summaryEl.innerHTML = `<span class="installment-highlight">Com juros (${det.taxaMensalPercentual} a.m.):</span> ${det.parcelas}x de <strong>${formatarMoeda(det.valorParcela)}</strong> • Juros: <strong>${formatarMoeda(det.valorJuros)}</strong> • Total: <strong>${formatarMoeda(det.totalComJuros)}</strong>`;
+          summaryEl.innerHTML = `<span class="installment-highlight">Com juros (${det.taxaMensalPercentual} a.m.):</span> ${det.parcelas}x de <strong>${formatarMoeda(det.valorParcela)}</strong> • Juros: <strong>${formatarMoeda(det.valorJuros)}</strong> • Total: <strong>${formatarMoeda(det.totalComJuros)}</strong> • Frete Grátis`;
         }
       }
 
@@ -2651,10 +2782,10 @@
         paymentTotalLabel.textContent = formatarMoeda(subtotal);
         paymentInstallmentInfo.innerHTML =
           forma === 'Pix'
-            ? 'Pagamento à vista via <strong>Pix</strong> (sem juros).'
+            ? 'Pagamento à vista via <strong>Pix</strong> (sem juros • Frete Grátis).'
             : forma === 'Boleto Bancário'
-            ? 'Pagamento via <strong>Boleto Bancário</strong> (sem juros).'
-            : '';
+            ? 'Pagamento via <strong>Boleto Bancário</strong> (sem juros • Frete Grátis).'
+            : 'Frete Grátis aplicado ao pedido.';
       }
     }
 
@@ -2684,7 +2815,7 @@
           <div class="cart-item">
             <div>
               <div class="cart-item-title">${item.nome}</div>
-              <div class="cart-item-sub">${formatarMoeda(item.preco)} cada • Subtotal: ${formatarMoeda(item.preco * item.qtd)}</div>
+              <div class="cart-item-sub">${formatarMoeda(item.preco)} cada • Subtotal: ${formatarMoeda(item.preco * item.qtd)} • Frete Grátis</div>
             </div>
             <div class="qty-controls">
               <button type="button" class="qty-btn" data-action="dec" data-idx="${idx}">-</button>
@@ -2712,7 +2843,7 @@
           <div class="cart-item">
             <div>
               <div class="cart-item-title">${item.nome}</div>
-              <div class="cart-item-sub">${item.qtd}x de ${formatarMoeda(item.preco)}</div>
+              <div class="cart-item-sub">${item.qtd}x de ${formatarMoeda(item.preco)} • Frete Grátis</div>
             </div>
             <div style="font-weight:700;">${formatarMoeda(item.preco * item.qtd)}</div>
           </div>
@@ -2888,8 +3019,8 @@
         infoPagamentoBox.classList.add('visible');
         infoPagamentoBox.textContent =
           forma === 'Pix'
-            ? 'Pagamento via Pix selecionado (0,00% de juros): os dados do pedido serão processados para liberação imediata do Pix.'
-            : 'Boleto Bancário selecionado (0,00% de juros): os dados do pedido serão processados para emissão do boleto.';
+            ? 'Pagamento via Pix selecionado (0,00% de juros • Frete Grátis): liberação imediata do pedido.'
+            : 'Boleto Bancário selecionado (0,00% de juros • Frete Grátis): emissão rápida para pagamento.';
       } else {
         infoPagamentoBox.classList.remove('visible');
         infoPagamentoBox.textContent = '';
@@ -2992,7 +3123,7 @@
       document.getElementById('trackingOrderSummary').innerHTML = `
         <strong>Cliente:</strong> ${ultimoPedido.cliente}<br/>
         <strong>Itens:</strong> ${ultimoPedido.itens}<br/>
-        <strong>Pagamento:</strong> ${ultimoPedido.pagamento} • <strong>Total:</strong> ${ultimoPedido.total}<br/>
+        <strong>Frete:</strong> Grátis • <strong>Pagamento:</strong> ${ultimoPedido.pagamento} • <strong>Total:</strong> ${ultimoPedido.total}<br/>
         <strong>Endereço de entrega:</strong> ${ultimoPedido.endereco || 'Não informado'}
       `;
     }
@@ -3024,7 +3155,7 @@
       const totalFormatado = formatarMoeda(valorFinalNumerico);
       const descPagamento = ehCartao
         ? `${formaPagamento} (${bandeira} • ${detParcela.descricaoCurta})`
-        : `${formaPagamento} (Sem juros)`;
+        : `${formaPagamento} (Sem juros • Frete Grátis)`;
 
       const payload = {
         nome: nomeCliente,
@@ -3032,6 +3163,7 @@
         email: document.getElementById('email').value.trim(),
         contaCliente: contaCliente ? `${contaCliente.nome} (${contaCliente.provedor})` : 'Visitante',
         produto: resumoItens,
+        frete: 'Grátis',
         valor: totalFormatado,
         formaPagamento,
         metodoPagamento: formaPagamento,
@@ -3082,6 +3214,7 @@
           <div><strong>Código de rastreio:</strong> <span style="color:#ff9aa3;font-weight:700;">${codigoRastreio}</span></div>
           <div><strong>Cliente:</strong> ${nomeCliente}</div>
           <div><strong>Itens:</strong> ${resumoItens}</div>
+          <div><strong>Frete:</strong> Grátis</div>
           <div><strong>Forma de pagamento:</strong> ${descPagamento}</div>
           <div><strong>Total:</strong> ${totalFormatado}</div>
         `;
